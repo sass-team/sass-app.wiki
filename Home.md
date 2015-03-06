@@ -34,6 +34,6 @@ Besides the above core CRUD features the app provides additional features:
     - Backup database to production server in SQL format.
     - Backup database to a Dropbox account in SQL format.
     - Export appointments data to a Dropbox in Excel format.
-    - Support: Hands on & Youtube 'How to'
+- Support: Hands on & [[Youtube 'How to'](https://www.youtube.com/channel/UCum32knqNNMJWP-DkKqpBDg)
 
 > SASS App developers are currently in process of adding search/show complex statics data. e.g. Average appointments per tutor during 2015 Spring Semester.
